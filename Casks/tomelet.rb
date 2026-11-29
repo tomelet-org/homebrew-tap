@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "tomelet" do
-  version "1.5.2,148"
-  sha256 "91ca7b7560cfb9720692f7e3dc7d8cd16a773afadebe8773fa32db1348cc8e16"
+  version "1.5.3,150"
+  sha256 "76f3ad0fcaaaf03bd87fb25ef26944b8c95a508cfb26d68abc02f657471f299e"
 
   url "https://github.com/tomelet-org/tomelet-downloads/releases/download/app-v#{version.csv.first}%2B#{version.csv.second}/tomelet-#{version.csv.first}-macos.dmg"
   name "Tomelet"
