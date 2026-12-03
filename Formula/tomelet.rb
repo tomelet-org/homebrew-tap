@@ -1,9 +1,9 @@
 class Tomelet < Formula
   desc "Read and annotate your ebooks"
   homepage "https://tomelet.app/"
-  url "https://github.com/tomelet-org/tomelet-downloads/releases/download/app-v1.5.3%2B150/tomelet-1.5.3-linux-x86_64.tar.gz"
-  version "1.5.3.150"
-  sha256 "6972fa2a2d3d9fd2b41b5e919caa2a53a7f63da7004331a1b72c3ea53e3dcc1c"
+  url "https://github.com/tomelet-org/tomelet-downloads/releases/download/app-v1.5.4%2B152/tomelet-1.5.4-linux-x86_64.tar.gz"
+  version "1.5.4.152"
+  sha256 "a4c770c9f24cf556eeb19b16b6c46fe3de2593b0c0fb0829f8baddff1e00adac"
   # Tomelet is proprietary; the shipped AppStream metadata links to its terms.
   license :cannot_represent
 
